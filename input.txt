@@ -1,0 +1,5 @@
+Hello Node.js
+Streams are powerful
+We are learning backend
+File handling is important
+This is a test file
